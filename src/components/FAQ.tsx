@@ -3,12 +3,15 @@ const questions = [
   "Another common customer question goes here?",
   "Add a question about your process or service here?",
   "Add a final important question here?",
+  "Add a question about pricing or availability here?",
+  "Add a question about timelines or next steps here?",
+  "Add another helpful customer question here?",
 ];
 
 function FAQ() {
   return (
     <section
-      className="grid min-h-screen scroll-mt-20 grid-cols-1 gap-12 bg-white px-7 py-18 text-neutral-800 lg:scroll-mt-24 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24 lg:p-24"
+      className="grid min-h-screen grid-cols-1 gap-12 bg-white px-7 pt-28 pb-16 text-neutral-800 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24 lg:px-24 lg:pt-36 lg:pb-20"
       id="faq"
       aria-labelledby="faq-title"
     >
